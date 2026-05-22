@@ -1,0 +1,18 @@
+# generated/temporary
+99_归档_不纳入公开提交/
+__pycache__/
+*.pyc
+tmp/
+
+# office temp
+~$*.docx
+~$*.xlsx
+
+# local envs
+.env
+.venv/
+venv/
+
+# os
+Thumbs.db
+Desktop.ini

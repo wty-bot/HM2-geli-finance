@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+python-docx
+openpyxl
+XlsxWriter
+PyMuPDF
+requests
